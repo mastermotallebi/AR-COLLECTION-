@@ -1,0 +1,8 @@
+{
+  "name": "اِی‌آر کالکشن",
+  "description": "پیش‌نمایش فروشگاه اینترنتی اِی‌آر کالکشن —فروش آنلاین پوشاک",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

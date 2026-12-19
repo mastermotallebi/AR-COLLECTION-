@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F4F2EC"/>
+  <ellipse cx="300" cy="522" rx="145" ry="16" fill="#1D2116" fill-opacity="0.06"/>
+  <!-- Knit Sweater Flat -->
+  <path d="M214 146C235 130 264 124 300 124C336 124 365 130 386 146L466 196C477 203 482 215 486 232L512 390C515 405 504 418 489 420L456 424C443 426 431 417 429 404L408 266L408 468C408 486 394 500 376 500L224 500C206 500 192 486 192 468L192 266L171 404C169 417 157 426 144 424L111 420C96 418 85 405 88 390L114 232C118 215 123 203 134 196L214 146Z" fill="#B8A98C" stroke="#8C7E62" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Ribbed Knit Collar -->
+  <path d="M240 132C258 158 278 170 300 170C322 170 342 158 360 132" stroke="#8C7E62" stroke-width="3" fill="#A59578"/>
+  <path d="M248 128C264 148 281 156 300 156C319 156 336 148 352 128" stroke="#6E624A" stroke-width="2" stroke-dasharray="4 4"/>
+  <!-- Ribbed Hem & Cuffs -->
+  <path d="M192 460L408 460L408 476C408 489 396 500 382 500L218 500C204 500 192 489 192 476V460Z" fill="#A59578" stroke="#8C7E62" stroke-width="2"/>
+  <path d="M210 462V498M228 462V498M246 462V498M264 462V498M282 462V498M300 462V498M318 462V498M336 462V498M354 462V498M372 462V498M390 462V498" stroke="#8C7E62" stroke-width="1.5" stroke-opacity="0.55"/>
+  <path d="M92 384L174 394L170 416L88 406Z" fill="#A59578" stroke="#8C7E62" stroke-width="2"/>
+  <path d="M508 384L426 394L430 416L512 406Z" fill="#A59578" stroke="#8C7E62" stroke-width="2"/>
+  <!-- Subtle Texture Lines -->
+  <path d="M236 196V444M268 196V444M300 196V444M332 196V444M364 196V444" stroke="#9B8C70" stroke-width="1.5" stroke-opacity="0.35"/>
+  <path d="M218 148L192 266M382 148L408 266" stroke="#8C7E62" stroke-width="2" stroke-opacity="0.6"/>
+  <text x="300" y="556" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#6D6A5B">MERINO KNITWEAR</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F4F2EC"/>
+  <ellipse cx="300" cy="512" rx="138" ry="18" fill="#1D2116" fill-opacity="0.08"/>
+  <!-- Handles -->
+  <path d="M224 236V154C224 114 258 84 300 84C342 84 376 114 376 154V236" stroke="#2E261E" stroke-width="20" stroke-linecap="round"/>
+  <path d="M224 236V154C224 114 258 84 300 84C342 84 376 114 376 154V236" stroke="#463A2E" stroke-width="12" stroke-linecap="round"/>
+  <!-- Structured Minimal Tote Body -->
+  <path d="M150 220H450L428 486C427 498 417 506 405 506H195C183 506 173 498 172 486L150 220Z" fill="#3A3127" stroke="#262019" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Soft Panel Highlight -->
+  <path d="M150 220H300V506H195C183 506 173 498 172 486L150 220Z" fill="#463B2F" fill-opacity="0.5"/>
+  <!-- Top Edge Seam -->
+  <path d="M160 236H440" stroke="#C9B382" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <!-- Brass Hardware Studs -->
+  <circle cx="224" cy="242" r="6" fill="#C9B382" stroke="#6E5A33" stroke-width="1.5"/>
+  <circle cx="376" cy="242" r="6" fill="#C9B382" stroke="#6E5A33" stroke-width="1.5"/>
+  <!-- Subtle AR Star Emblem -->
+  <path d="M300 356L305 371L320 376L305 381L300 396L295 381L280 376L295 371L300 356Z" fill="#C9B382" fill-opacity="0.85"/>
+  <text x="300" y="556" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#6D6A5B">STRUCTURED TOTE</text>
+</svg>

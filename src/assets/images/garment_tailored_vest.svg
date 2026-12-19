@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F4F2EC"/>
+  <ellipse cx="300" cy="524" rx="115" ry="14" fill="#1D2116" fill-opacity="0.06"/>
+  <!-- Minimal Tailored Vest / Gilet -->
+  <path d="M216 122H260L300 264L340 122H384L426 178C402 222 396 276 410 342L414 484L300 508L186 484L190 342C204 276 198 222 174 178L216 122Z" fill="#485628" stroke="#2D3718" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Inner V-Neck Shadow -->
+  <path d="M260 122L300 264L340 122L322 122L300 198L278 122H260Z" fill="#2D3718" fill-opacity="0.32"/>
+  <!-- Lapel Folds -->
+  <path d="M260 122L242 230L300 292L300 264L260 122Z" fill="#546430" stroke="#2D3718" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M340 122L358 230L300 292L300 264L340 122Z" fill="#546430" stroke="#2D3718" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Center Line & Buttons -->
+  <path d="M300 292V476" stroke="#2D3718" stroke-width="2"/>
+  <circle cx="300" cy="322" r="5" fill="#C9B382" stroke="#2D3718" stroke-width="1.5"/>
+  <circle cx="300" cy="374" r="5" fill="#C9B382" stroke="#2D3718" stroke-width="1.5"/>
+  <circle cx="300" cy="426" r="5" fill="#C9B382" stroke="#2D3718" stroke-width="1.5"/>
+  <!-- Welt Pockets -->
+  <line x1="210" y1="398" x2="262" y2="398" stroke="#2D3718" stroke-width="4" stroke-linecap="round"/>
+  <line x1="338" y1="398" x2="390" y2="398" stroke="#2D3718" stroke-width="4" stroke-linecap="round"/>
+  <!-- Back Hem Notch -->
+  <path d="M300 476L278 503M300 476L322 503" stroke="#2D3718" stroke-width="2.5"/>
+  <text x="300" y="556" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#6D6A5B">TAILORED GILET</text>
+</svg>

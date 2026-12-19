@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F4F2EC"/>
+  <ellipse cx="300" cy="518" rx="135" ry="15" fill="#1D2116" fill-opacity="0.06"/>
+  <!-- Heavyweight Boxy Tee Flat -->
+  <path d="M214 140C244 156 356 156 386 140L486 196L514 282L432 316L406 254V482C406 492 398 500 388 500H212C202 500 194 492 194 482V254L168 316L86 282L114 196L214 140Z" fill="#E6E1D5" stroke="#B7B09E" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Thick Ribbed Crew Neck -->
+  <path d="M222 142C246 176 354 176 378 142" stroke="#B7B09E" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <path d="M222 142C246 176 354 176 378 142" stroke="#DED8C9" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <!-- Drop Shoulder Seams -->
+  <path d="M194 254L176 212M406 254L424 212" stroke="#B7B09E" stroke-width="2" stroke-dasharray="4 3"/>
+  <!-- Double Stitch Hem -->
+  <path d="M194 476H406" stroke="#B7B09E" stroke-width="2" stroke-dasharray="5 3"/>
+  <!-- Subtle Minimal Chest Embroidery Star -->
+  <path d="M352 246L355 254L363 257L355 260L352 268L349 260L341 257L349 254L352 246Z" fill="#485628"/>
+  <text x="300" y="556" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#6D6A5B">HEAVYWEIGHT TEE</text>
+</svg>
